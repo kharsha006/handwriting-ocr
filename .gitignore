@@ -1,0 +1,8 @@
+node_modules/
+backend/google-credentials.json
+backend/.env
+backend/ocr_database.sqlite
+backend/*.sqlite
+dist/
+.DS_Store
+*.log
